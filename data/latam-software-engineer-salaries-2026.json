@@ -10,8 +10,8 @@
   },
   "license": "CC-BY-4.0",
   "fx_reference_date": "2026-11-13",
-  "us_benchmark_source": "U.S. Bureau of Labor Statistics (BLS) Occupational Employment and Wage Statistics (May 2025)",
-  "record_count": 34,
+  "us_benchmark_source": "U.S. Bureau of Labor Statistics (BLS) Occupational Employment and Wage Statistics (May 2025) and Levels.fyi San Francisco Bay Area & New York City Area Software Engineer Benchmarks (Nov 2026)",
+  "record_count": 38,
   "records": [
     {
       "country": "Brazil",
@@ -386,6 +386,50 @@
       "monthly_usd": 8690,
       "source": "BLS",
       "data_date": "May 2025"
+    },
+    {
+      "country": "SF Bay (Senior)",
+      "pay_point": "Median total comp (25th $264,500; 75th $479,722; 90th $628,000; n=5,800+)",
+      "yearly_local": "$350,000",
+      "yearly_usd_display": "$350,000",
+      "yearly_usd": 350000,
+      "monthly_usd_display": "$29,167",
+      "monthly_usd": 29167,
+      "source": "Levels.fyi SF Bay Area Senior SWE",
+      "data_date": "Nov 2026"
+    },
+    {
+      "country": "SF Bay (All SWE)",
+      "pay_point": "Median total comp (25th $208,333; 75th $388,000; 90th $520,000; n=11,000+)",
+      "yearly_local": "$283,838",
+      "yearly_usd_display": "$283,838",
+      "yearly_usd": 283838,
+      "monthly_usd_display": "$23,653",
+      "monthly_usd": 23653,
+      "source": "Levels.fyi SF Bay Area All SWE",
+      "data_date": "Nov 2026"
+    },
+    {
+      "country": "NYC (Senior)",
+      "pay_point": "Median total comp (n=2,900+)",
+      "yearly_local": "$255,500",
+      "yearly_usd_display": "$255,500",
+      "yearly_usd": 255500,
+      "monthly_usd_display": "$21,292",
+      "monthly_usd": 21292,
+      "source": "Levels.fyi NYC Area Senior SWE",
+      "data_date": "Nov 2026"
+    },
+    {
+      "country": "NYC (All SWE)",
+      "pay_point": "Median total comp (25th $144,000; 75th $288,000; 90th $385,000; n=7,200+)",
+      "yearly_local": "$200,000",
+      "yearly_usd_display": "$200,000",
+      "yearly_usd": 200000,
+      "monthly_usd_display": "$16,667",
+      "monthly_usd": 16667,
+      "source": "Levels.fyi NYC Area All SWE",
+      "data_date": "Nov 2026"
     }
   ]
 }
